@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/poojab17/dsa/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/poojab17/dsa/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/poojab17/dsa/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/poojab17/dsa/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0938-range-sum-of-bst](https://github.com/poojab17/dsa/tree/master/0938-range-sum-of-bst) |
 | [1192-critical-connections-in-a-network](https://github.com/poojab17/dsa/tree/master/1192-critical-connections-in-a-network) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/poojab17/dsa/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/poojab17/dsa/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/poojab17/dsa/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Range Minimum/Maximum Query
 |  |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/poojab17/dsa/tree/master/1192-critical-connections-in-a-network) |
+| [1971-find-if-path-exists-in-graph](https://github.com/poojab17/dsa/tree/master/1971-find-if-path-exists-in-graph) |
 ## Biconnected Component
 |  |
 | ------- |
@@ -307,4 +310,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/poojab17/dsa/tree/master/0200-number-of-islands) |
+| [1971-find-if-path-exists-in-graph](https://github.com/poojab17/dsa/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
