@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/poojab17/dsa/tree/master/0062-unique-paths) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/poojab17/dsa/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/poojab17/dsa/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/poojab17/dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Combinatorics
