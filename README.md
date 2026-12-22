@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/poojab17/dsa/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/poojab17/dsa/tree/master/0020-valid-parentheses) |
+| [0067-add-binary](https://github.com/poojab17/dsa/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/poojab17/dsa/tree/master/0072-edit-distance) |
 | [0205-isomorphic-strings](https://github.com/poojab17/dsa/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/poojab17/dsa/tree/master/0387-first-unique-character-in-a-string) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/poojab17/dsa/tree/master/0067-add-binary) |
 | [0338-counting-bits](https://github.com/poojab17/dsa/tree/master/0338-counting-bits) |
 | [2351-first-letter-to-appear-twice](https://github.com/poojab17/dsa/tree/master/2351-first-letter-to-appear-twice) |
 ## Array
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/poojab17/dsa/tree/master/0067-add-binary) |
 | [0946-validate-stack-sequences](https://github.com/poojab17/dsa/tree/master/0946-validate-stack-sequences) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/poojab17/dsa/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/poojab17/dsa/tree/master/2073-time-needed-to-buy-tickets) |
@@ -285,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/poojab17/dsa/tree/master/0062-unique-paths) |
+| [0067-add-binary](https://github.com/poojab17/dsa/tree/master/0067-add-binary) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/poojab17/dsa/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/poojab17/dsa/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/poojab17/dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
