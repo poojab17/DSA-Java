@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/poojab17/dsa/tree/master/0067-add-binary) |
 | [0338-counting-bits](https://github.com/poojab17/dsa/tree/master/0338-counting-bits) |
 | [2351-first-letter-to-appear-twice](https://github.com/poojab17/dsa/tree/master/2351-first-letter-to-appear-twice) |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/poojab17/dsa/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 ## Array
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/poojab17/dsa/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/poojab17/dsa/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/poojab17/dsa/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/poojab17/dsa/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/poojab17/dsa/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/poojab17/dsa/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/poojab17/dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
