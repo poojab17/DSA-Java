@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/poojab17/dsa/tree/master/0067-add-binary) |
 | [0338-counting-bits](https://github.com/poojab17/dsa/tree/master/0338-counting-bits) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/poojab17/dsa/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/poojab17/dsa/tree/master/2351-first-letter-to-appear-twice) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/poojab17/dsa/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 ## Array
