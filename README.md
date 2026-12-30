@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/poojab17/dsa/tree/master/0338-counting-bits) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/poojab17/dsa/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/poojab17/dsa/tree/master/2351-first-letter-to-appear-twice) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/poojab17/dsa/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/poojab17/dsa/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 ## Array
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2187-minimum-time-to-complete-trips](https://github.com/poojab17/dsa/tree/master/2187-minimum-time-to-complete-trips) |
 | [2295-replace-elements-in-an-array](https://github.com/poojab17/dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/poojab17/dsa/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/poojab17/dsa/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/poojab17/dsa/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/poojab17/dsa/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/poojab17/dsa/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
@@ -326,4 +328,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/poojab17/dsa/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/poojab17/dsa/tree/master/1971-find-if-path-exists-in-graph) |
+## Brainteaser
+|  |
+| ------- |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/poojab17/dsa/tree/master/2425-bitwise-xor-of-all-pairings) |
 <!---LeetCode Topics End-->
